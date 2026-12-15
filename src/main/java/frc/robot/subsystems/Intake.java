@@ -24,7 +24,8 @@ enum State {
 }
 
   /** Creates a new Intake. */
-  public Intake() {}
+  public  Intake() {
+  }
 
   @Override
   public void periodic() {
@@ -45,14 +46,14 @@ enum State {
   }
 
   public void intake() {
-    currentState =State.INTAKING;
+    currentState = State.INTAKING;
     }
 
   public void outtake() {
-    currentState =State.OUTTAKING;
+    currentState = State.OUTTAKING;
     }
     
     public void inert() {
-    currentState =State.INERT;
+    currentState = State.INERT;
     }
 }
